@@ -1,4 +1,4 @@
-# That's the (kinda) wrong place!
+# That's (kinda) the wrong place!
 Moon Wizards resides on [Codeberg](https://codeberg.org/MoonWizards).
 
 If you know why you're here, you're most likely looking for [Mixite/13](https://github.com/Moon-Wizards/Mixite-13).
